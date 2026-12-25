@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["k-3f16472f/nede-gl.js","k-3f16472f/obshchee.js","k-3f16472f/takt.js","k-3f16472f/nede-raider.js","k-3f16472f/rolik-fajl.js","k-3f16472f/nede-negler.js"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["k-adc3c7e0/nede-gl.js","k-adc3c7e0/obshchee.js","k-adc3c7e0/takt.js","k-adc3c7e0/nede-raider.js","k-adc3c7e0/rolik-fajl.js","k-adc3c7e0/nede-negler.js"])))=>i.map(i=>d[i]);
 import{a,o,u}from"./obshchee.js";import{t}from"./preload-helper.js";var i=a=>a+`in vec2 v;out vec4 o;uniform sampler2D uF;uniform vec4 uVi;uniform vec2 uL;uniform float uT,uSv,uPc;
 void main(){vec2 s=vec2(v.x,1.-v.y),u=uVi.xy+s*uVi.zw;
  // глубина на глаз: стена дальше, пол к нам ближе, кресло посередине
