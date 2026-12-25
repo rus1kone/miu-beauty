@@ -1,0 +1,1 @@
+var e={ms:16.7,kogda:-1e9,raz:0,k:1},t=!1,n=()=>t||=new Promise(n=>{let r=[],i=0,a=o=>{document.hidden?(t=!1,n(e.ms)):(i&&r.push(o-i),i=o,r.length<20?requestAnimationFrame(a):(r.sort((e,t)=>e-t),e.ms=r[5]>25?33.3:16.7,e.kogda=performance.now(),e.raz++,t=!1,n(e.ms)))};requestAnimationFrame(a)});export{n,e as t};
